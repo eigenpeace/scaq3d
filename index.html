@@ -1,0 +1,101 @@
+<title>SCAQ3D</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Jost:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+
+<main id="main" data-page="home">
+  <!-- HERO: 12-column grid. Copy spans 7, art spans 5; stacks on phones. -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <div class="eyebrow">Ideas into reality</div>
+        <h1>3D printed products and custom electronics, made to order.</h1>
+        <p class="hero__sub">Keychains, photo frames, decor and ESP32 builds. Buy on Amazon, Flipkart or Meesho, or order a custom piece directly.</p>
+        <div class="row">
+          <a class="btn btn--primary" href="products.html">Shop products</a>
+          <a class="btn btn--light" href="contact.html#bulk">Bulk order quote</a>
+        </div>
+        <dl class="stats">
+          <div><dt>Orders from</dt><dd class="tabular">₹200</dd></div>
+          <div><dt>Bulk rate</dt><dd class="tabular">₹8 / gram</dd></div>
+          <div><dt>Layer detail</dt><dd class="tabular">0.12 mm</dd></div>
+        </dl>
+      </div>
+      <div class="hero__art" data-print role="img" aria-label="The SCAQ logo being 3D printed layer by layer. Press to replay." tabindex="0">
+        <svg viewBox="0 0 200 200" width="360" height="360" aria-hidden="true">
+          <defs><clipPath id="tri"><polygon points="100,78 142,172 58,172"/></clipPath></defs>
+          <line x1="20" y1="178" x2="180" y2="178" stroke="#2C3034" stroke-width="2"/>
+          <polyline data-chev points="38,172 100,30 162,172" fill="none" stroke="#F5F5F5" stroke-width="9" stroke-linejoin="miter"/>
+          <g clip-path="url(#tri)" style="fill:var(--accent)"><rect data-layer x="50" y="86" width="100" height="5"/><rect data-layer x="50" y="98" width="100" height="5"/><rect data-layer x="50" y="110" width="100" height="5"/><rect data-layer x="50" y="122" width="100" height="5"/><rect data-layer x="50" y="134" width="100" height="5"/><rect data-layer x="50" y="146" width="100" height="5"/><rect data-layer x="50" y="158" width="100" height="5"/></g>
+          <g data-nozzle opacity="0"><rect x="-9" y="-26" width="18" height="12" rx="2" fill="#6B7075"/><polygon points="-6,-14 6,-14 0,0" fill="#F5F5F5"/></g>
+        </svg>
+        <div class="hero__status tabular" data-status>SCAQ · print ready</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAGLINE from the logo -->
+  <section class="tagline" aria-label="Our promise">
+    <div class="wrap">
+      <p class="tagline__text">Ideas into reality</p>
+      <span class="tagline__rule" aria-hidden="true"></span>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section__head"><div><div class="eyebrow">Shop by type</div><h2>What we make</h2></div><a class="btn btn--sm" href="products.html">All products</a></div>
+      <div class="tiles" data-categories></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section__head"><div><div class="eyebrow">Featured</div><h2>Popular products</h2></div><a class="btn btn--sm" href="products.html">View catalog</a></div>
+      <div class="catalog" data-catalog data-limit="4"></div>
+    </div>
+  </section>
+
+  <!-- BULK BAND -->
+  <section class="section band">
+    <div class="wrap band__grid">
+      <div class="band__copy">
+        <div class="eyebrow">Bulk orders</div>
+        <h2 style="font-size:clamp(30px,5vw,48px);margin-block:10px 14px">₹8 per gram for bulk.</h2>
+        <p class="lead">Need 20 keychains for an event or 100 parts for a project? Enter the weight and quantity to see an estimate, then send it to us for a quote.</p>
+      </div>
+      <div class="band__calc" data-calc></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section__head"><div><div class="eyebrow">Custom projects</div><h2>From the workshop</h2></div><a class="btn btn--sm" href="portfolio.html">Full portfolio</a></div>
+      <div class="portfolio" data-portfolio data-limit="3"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap two">
+      <div class="two__a">
+        <div class="eyebrow">Marketplaces</div>
+        <h2 style="font-size:clamp(28px,4.5vw,40px);margin-block:10px 12px">Find us where you shop.</h2>
+        <p class="lead">Order from the platform you already trust, with its delivery and returns.</p>
+      </div>
+      <div class="two__b"><div class="stores" data-stores></div></div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/util.js"></script>
+<script src="js/festivals.js"></script>
+<script src="js/analytics.js"></script>
+<script src="js/carousel.js"></script>
+<script src="js/main.js"></script>

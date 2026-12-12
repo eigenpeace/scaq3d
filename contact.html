@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SCAQ3D Contact</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Jost:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}[hidden]{display:none!important}</style>
+</head>
+<body data-page="contact">
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+
+<main id="main">
+  <div class="wrap page-head">
+    <div class="eyebrow">Contact</div>
+    <h1>Order or ask us anything.</h1>
+    <p class="lead">Describe what you need and we reply with a quote. Orders start from ₹200.</p>
+  </div>
+  <section class="section">
+    <div class="wrap two">
+      <div class="two__a">
+        <form class="form" data-contact-form novalidate>
+          <label class="field">Your name<input id="name" type="text" maxlength="60" autocomplete="name" aria-describedby="name-err"><span class="field__err" id="name-err"></span></label>
+          <label class="field">Phone (optional)<input id="phone" type="tel" maxlength="20" autocomplete="tel" aria-describedby="phone-err"><span class="field__err" id="phone-err"></span></label>
+          <label class="field">What do you need?<select id="topic" aria-describedby="topic-err"></select><span class="field__err" id="topic-err"></span></label>
+          <label class="field">Details<textarea id="details" maxlength="600" placeholder="Size, colours, quantity, photo or file you will send" aria-describedby="details-err"></textarea><span class="field__err" id="details-err"></span></label>
+          <div class="row">
+            <button class="btn btn--primary" type="submit">Prepare message</button>
+            <a class="btn" data-wa hidden aria-disabled="true">Send on WhatsApp</a>
+            <button class="btn" type="button" data-copy hidden>Copy message</button>
+          </div>
+          <div class="hint" data-result role="status"></div>
+        </form>
+      </div>
+      <div class="two__b">
+        <div>
+          <h2 style="font-size:26px;margin-bottom:12px">Call or message</h2>
+          <ul class="info" data-contacts></ul>
+        </div>
+        <div>
+          <h2 style="font-size:26px;margin-bottom:12px">Marketplaces</h2>
+          <div class="stores" data-stores></div>
+        </div>
+        <div id="bulk">
+          <h2 style="font-size:26px;margin-bottom:12px">Bulk price estimate</h2>
+          <div data-calc></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/util.js"></script>
+<script src="js/festivals.js"></script>
+<script src="js/analytics.js"></script>
+<script src="js/carousel.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
