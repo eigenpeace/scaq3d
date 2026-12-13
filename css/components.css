@@ -230,3 +230,10 @@ table.vt { border-collapse: collapse; width: 100%; font-size: 14px; font-variant
 table.vt th, table.vt td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
 table.vt th { font: 600 12px var(--font-body); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .notice { padding: 14px 16px; border: 1px dashed var(--line); border-radius: var(--radius); color: var(--muted); }
+@media (max-width: 899px) {
+  .band__grid,
+  .two {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+}
