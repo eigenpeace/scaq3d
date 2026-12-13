@@ -17,7 +17,7 @@ window.SCAQ = {
   email: "",
 
   // Your live web address once the site is online, e.g. "https://scaq3d.com/". Used for share links.
-  siteUrl: "",
+  siteUrl: "https://eigenpeace.github.io/scaq3d/",
 
   // Visitor analytics. Paste a Google Analytics 4 Measurement ID (looks like G-XXXXXXXXXX) once the site is
   // online on your own domain. Google then shows visitors, returning visitors and clicks.
