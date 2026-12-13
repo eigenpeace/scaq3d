@@ -1,0 +1,41 @@
+/* 1. DESIGN TOKENS. Change a colour or font here and every page follows. */
+:root {
+  /* brand (from the SCAQ logo): black, white, layer orange */
+  --brand: #0B0B0C;
+  --on-brand: #F5F5F5;
+  --on-brand-muted: #A9AFB4;
+  --brand-line: #24272B;
+
+  /* theme surfaces */
+  --bg: #F3F4F5;
+  --surface: #FFFFFF;
+  --ink: #0E0F11;
+  --muted: #566067;
+  --line: #D9DDE0;
+  --accent: #E8601C;
+  --accent-ink: #B2410A;
+  --danger: #B3261E;
+
+  /* type */
+  --font-display: "Jost", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+
+  /* layout */
+  --max: 1160px;
+  --radius: 10px;
+  --gap: 16px;
+  --header-h: 64px;
+
+  /* festival theme hooks (set by js/festivals.js) */
+  --glow1: transparent;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0C0D0F; --surface: #15171A; --ink: #F1F2F3; --muted: #9BA2A8; --line: #272B30;
+    --accent: #F0742F; --accent-ink: #FF8C50; --danger: #FF8A80; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0C0D0F; --surface: #15171A; --ink: #F1F2F3; --muted: #9BA2A8; --line: #272B30;
+  --accent: #F0742F; --accent-ink: #FF8C50; --danger: #FF8A80; color-scheme: dark;
+}
