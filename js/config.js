@@ -8,7 +8,7 @@ window.SCAQ = {
      To switch your primary number later, either put the new number in the second slot and
      set primary: 1, or just replace the phone in the first slot. */
   contacts: [
-    { label: "Primary", phone: "" },
+    { label: "Primary", phone: "919133000334" },
     { label: "Second",  phone: "" }
   ],
   primary: 0,
