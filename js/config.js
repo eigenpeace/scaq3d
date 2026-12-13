@@ -13,7 +13,7 @@ window.SCAQ = {
   ],
   primary: 0,
 
-  instagram: "https://www.instagram.com/marthand_narayana",
+instagram: "https://www.instagram.com/scaq3d/",
   email: "",
 
   // Your live web address once the site is online, e.g. "https://scaq3d.com/". Used for share links.
